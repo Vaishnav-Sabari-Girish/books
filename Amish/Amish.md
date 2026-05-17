@@ -11,7 +11,7 @@
 
 ## Ram Chandra Series 
 
-- [x] Scion of Ikshvaku
+- [ ] Scion of Ikshvaku
 - [x] Sita: Warrior of Mithila
 - [x] Raavan: Enemy of Aryavarta
 - [x] War of Lanka
